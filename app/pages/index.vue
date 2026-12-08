@@ -88,35 +88,6 @@ const desktopDownload = computed(
         null
 );
 
-// The build that matches the visitor's OS. On Windows this is the direct
-// installer, which takes second place behind the Microsoft Store.
-const deviceDownload = computed(() => {
-    if (detectedPlatform.value === "android") {
-        return {
-            label: "Get it on Google Play",
-            href: googlePlayStoreUrl,
-            icon: "simple-icons:googleplay",
-            external: true,
-        };
-    }
-
-    if (desktopDownload.value) {
-        return {
-            label: `Download for ${desktopDownload.value.label}`,
-            href: desktopDownload.value.href,
-            icon: desktopDownload.value.icon,
-            external: false,
-        };
-    }
-
-    return {
-        label: "Download",
-        href: "/downloads",
-        icon: "material-symbols:download-rounded",
-        external: false,
-    };
-});
-
 const features = [
     {
         icon: "material-symbols:translate-rounded",
@@ -226,21 +197,21 @@ useHead({
 
                 <div class="btn-row hero-actions">
                     <a
-                        v-if="isWindows"
-                        :href="microsoftStoreHref"
+                        :href="googlePlayStoreUrl"
                         class="btn btn--primary"
+                        target="_blank"
+                        rel="noopener noreferrer"
                     >
+                        <Icon name="simple-icons:googleplay" size="19" />
+                        Download for Android
+                    </a>
+                    <a v-if="isWindows" :href="microsoftStoreHref" class="btn">
                         <Icon name="simple-icons:microsoftstore" size="19" />
                         Get from Microsoft Store
                     </a>
-                    <a
-                        :href="deviceDownload.href"
-                        :class="isWindows ? 'btn' : 'btn btn--primary'"
-                        :target="deviceDownload.external ? '_blank' : undefined"
-                        :rel="deviceDownload.external ? 'noopener noreferrer' : undefined"
-                    >
-                        <Icon :name="deviceDownload.icon" size="19" />
-                        {{ deviceDownload.label }}
+                    <a v-if="!isAndroid" :href="desktopDownload?.href || '/downloads'" class="btn">
+                        <Icon :name="desktopDownload?.icon || 'material-symbols:download-rounded'" size="19" />
+                        {{ desktopDownload ? `Download for ${desktopDownload.label}` : "Download" }}
                     </a>
                     <a
                         :href="webAppUrl"
@@ -251,21 +222,10 @@ useHead({
                         <Icon name="material-symbols:open-in-new-rounded" size="19" />
                         Open web app
                     </a>
-                    <a
-                        v-if="!isAndroid"
-                        :href="googlePlayStoreUrl"
-                        class="btn btn--icon"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="Get it on Google Play"
-                        title="Get it on Google Play"
-                    >
-                        <Icon name="simple-icons:googleplay" size="19" />
-                    </a>
                 </div>
 
                 <p class="note hero-note">
-                    Free on Windows, macOS, Linux, Android, and the browser.
+                    Free on Android, Windows, macOS, Linux, and the browser.
                 </p>
 
                 <div class="theme-picker">
