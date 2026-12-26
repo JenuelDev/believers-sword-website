@@ -5,8 +5,8 @@
 // the reader cannot see on the page.
 //
 // The "free to use" section is worded to match /refund-policy and
-// /terms-and-condition, which document a free tier alongside paid "Sync" and
-// "Pro" subscriptions. An unqualified "no paywall, ever" here would contradict
+// /terms-and-condition, which document a free version alongside the paid "Sync"
+// subscription. An unqualified "no paywall, ever" here would contradict
 // both of those pages.
 const milestones = [
     {

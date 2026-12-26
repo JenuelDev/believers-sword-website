@@ -2,7 +2,7 @@
 useSeo({
     title: "Privacy Policy | Believers Sword",
     description:
-        "Read the Believers Sword privacy policy to understand how we collect, use, and protect your personal data.",
+        "What the Believers Sword mobile, desktop, and web apps and website collect, why, who receives it, how long it is kept, and how to delete it.",
 });
 
 defineOgImage("BelieverSwordOg", {
@@ -16,567 +16,310 @@ defineOgImage("BelieverSwordOg", {
     <main class="page-head">
         <div class="container">
             <div class="prose">
-            <h1>Privacy Policy</h1>
-            <p class="prose-updated">Last updated: November 11, 2026</p>
-        <p>
-            This Privacy Policy describes Our policies and procedures on the
-            collection, use and disclosure of Your information when You use the
-            Service and tells You about Your privacy rights and how the law
-            protects You.
-        </p>
-        <p>
-            We use Your Personal data to provide and improve the Service. By
-            using the Service, You agree to the collection and use of
-            information in accordance with this Privacy Policy. This Privacy
-            Policy has been created with the help of the
-            <a
-                href="https://www.termsfeed.com/privacy-policy-generator/"
-                rel="noopener noreferrer"
-                target="_blank"
-                >Privacy Policy Generator</a
-            >.
-        </p>
-        <h2>Interpretation and Definitions</h2>
-        <h3>Interpretation</h3>
-        <p>
-            The words of which the initial letter is capitalized have meanings
-            defined under the following conditions. The following definitions
-            shall have the same meaning regardless of whether they appear in
-            singular or in plural.
-        </p>
-        <h3>Definitions</h3>
-        <p>For the purposes of this Privacy Policy:</p>
-        <ul>
-            <li>
+                <h1>Privacy Policy</h1>
+                <p class="prose-updated">Last updated: December 26, 2026</p>
+
                 <p>
-                    <strong>Account</strong> means a unique account created for
-                    You to access our Service or parts of our Service.
+                    This policy explains what Believers Sword ("we", "us") collects,
+                    why, who receives it, and what you can do about it. It covers the
+                    Believers Sword mobile app, desktop app, web app, and the website
+                    at believersword.com (together, the "Service").
                 </p>
-            </li>
-            <li>
                 <p>
-                    <strong>Affiliate</strong> means an entity that controls, is
-                    controlled by or is under common control with a party, where
-                    &quot;control&quot; means ownership of 50% or more of the
-                    shares, equity interest or other securities entitled to vote
-                    for election of directors or other managing authority.
+                    You can read the Bible and study without an account. Notes,
+                    highlights, bookmarks, and prayers made without an account stay on
+                    your device.
                 </p>
-            </li>
-            <li>
+
+                <h2>What we collect</h2>
+
+                <h3>Account details</h3>
+                <p>When you create an account, we collect:</p>
+                <ul>
+                    <li>your name, username, and email address</li>
+                    <li>your password, which we store only as a one-way hash</li>
+                    <li>your denomination, if you select one</li>
+                    <li>your profile picture, if you upload or choose one</li>
+                </ul>
+
+                <h3>Study data</h3>
                 <p>
-                    <strong>Company</strong> (referred to as either &quot;the
-                    Company&quot;, &quot;We&quot;, &quot;Us&quot; or
-                    &quot;Our&quot; in this Agreement) refers to Believers
-                    Sword.
+                    If you use sync or the web app while signed in, we store your notes,
+                    clip notes, highlights, bookmarks, prayer lists, favorite sermons,
+                    and display settings on our servers so they can be backed up and
+                    shown on your devices. Notes and prayers can be very personal, so
+                    please only sync what you are comfortable storing online.
                 </p>
-            </li>
-            <li>
+
+                <h3>Activity and progress</h3>
                 <p>
-                    <strong>Cookies</strong> are small files that are placed on
-                    Your computer, mobile device or any other device by a
-                    website, containing the details of Your browsing history on
-                    that website among its many uses.
+                    When you are signed in, we store the days you open the app, read a
+                    devotional, or pray (with prayer time), along with your badges, game
+                    scores, and Bible Journey progress.
                 </p>
-            </li>
-            <li>
-                <p><strong>Country</strong> refers to: Philippines</p>
-            </li>
-            <li>
+
+                <h3>Personal devotional answers</h3>
                 <p>
-                    <strong>Device</strong> means any device that can access the
-                    Service such as a computer, a cellphone or a digital tablet.
+                    If you choose to personalize your devotionals, you can tell us your
+                    season of life, where you are in your faith, and the goals and topics
+                    you care about. We use these answers only to choose your readings. If
+                    you are signed in, they are saved to your account. If you are not,
+                    our server uses them to build your plan and does not store them.
                 </p>
-            </li>
-            <li>
+
+                <h3>Purchases</h3>
                 <p>
-                    <strong>Personal Data</strong> is any information that
-                    relates to an identified or identifiable individual.
+                    We store which plan you have, the store you bought it from, and when
+                    it renews or ends. The store or payment provider handles your card
+                    details. We never receive your full card number.
                 </p>
-            </li>
-            <li>
-                <p><strong>Service</strong> refers to the Website.</p>
-            </li>
-            <li>
+
+                <h3>Feedback and support</h3>
                 <p>
-                    <strong>Service Provider</strong> means any natural or legal
-                    person who processes the data on behalf of the Company. It
-                    refers to third-party companies or individuals employed by
-                    the Company to facilitate the Service, to provide the
-                    Service on behalf of the Company, to perform services
-                    related to the Service or to assist the Company in analyzing
-                    how the Service is used.
+                    We keep the feedback you send in the app and the emails you send us
+                    so we can answer and fix problems.
                 </p>
-            </li>
-            <li>
+
+                <h3>Technical data</h3>
                 <p>
-                    <strong>Usage Data</strong> refers to data collected
-                    automatically, either generated by the use of the Service or
-                    from the Service infrastructure itself (for example, the
-                    duration of a page visit).
+                    Like most online services, our servers and hosting providers receive
+                    your IP address and basic request details. We use them to deliver the
+                    Service, limit abuse, and find faults. Ads collect further data,
+                    described under <a href="#advertising">Advertising</a>.
                 </p>
-            </li>
-            <li>
+
+                <h2>Sensitive information</h2>
                 <p>
-                    <strong>Website</strong> refers to Believers Sword,
-                    accessible from
-                    <a
-                        href="https://www.believersword.com/"
-                        rel="external nofollow noopener"
-                        target="_blank"
-                        >https://www.believersword.com/</a
-                    >
+                    Your denomination, your faith answers, your prayers, and your notes
+                    can reveal your religious beliefs. Season of life answers can include
+                    pregnancy or caring for someone. We use this information only to
+                    provide the features you use. We do not sell it, and we do not give
+                    it to advertisers.
                 </p>
-            </li>
-            <li>
+
+                <h2>How we use your data</h2>
+                <ul>
+                    <li>To run your account, sync your study data, and restore it</li>
+                    <li>To personalize devotionals and show your progress</li>
+                    <li>To provide paid features and check your plan</li>
+                    <li>
+                        To send account emails, such as email verification and password
+                        resets
+                    </li>
+                    <li>To answer feedback, fix problems, and prevent abuse</li>
+                    <li>To show ads that help pay for the free version</li>
+                </ul>
                 <p>
-                    <strong>You</strong> means the individual accessing or using
-                    the Service, or the company, or other legal entity on behalf
-                    of which such individual is accessing or using the Service,
-                    as applicable.
+                    Where the law requires a legal basis, we rely on providing the
+                    Service you asked for, your consent (for example, for personalized
+                    ads and for sensitive details you choose to give), our legitimate
+                    interest in keeping the Service secure and working, and our legal
+                    obligations. You can withdraw consent at any time.
                 </p>
-            </li>
-        </ul>
-        <h2>Collecting and Using Your Personal Data</h2>
-        <h3>Types of Data Collected</h3>
-        <h4>Personal Data</h4>
-        <p>
-            While using Our Service, We may ask You to provide Us with certain
-            personally identifiable information that can be used to contact or
-            identify You. Personally identifiable information may include, but
-            is not limited to:
-        </p>
-        <ul>
-            <li>
-                <p>Email address</p>
-            </li>
-            <li>
-                <p>Usage Data</p>
-            </li>
-        </ul>
-        <h4>Usage Data</h4>
-        <p>Usage Data is collected automatically when using the Service.</p>
-        <p>
-            Usage Data may include information such as Your Device's Internet
-            Protocol address (e.g. IP address), browser type, browser version,
-            the pages of our Service that You visit, the time and date of Your
-            visit, the time spent on those pages, unique device identifiers and
-            other diagnostic data.
-        </p>
-        <p>
-            When You access the Service by or through a mobile device, We may
-            collect certain information automatically, including, but not
-            limited to, the type of mobile device You use, Your mobile device
-            unique ID, the IP address of Your mobile device, Your mobile
-            operating system, the type of mobile Internet browser You use,
-            unique device identifiers and other diagnostic data.
-        </p>
-        <p>
-            We may also collect information that Your browser sends whenever You
-            visit our Service or when You access the Service by or through a
-            mobile device.
-        </p>
-        <h4>Tracking Technologies and Cookies</h4>
-        <p>
-            We use Cookies and similar tracking technologies to track the
-            activity on Our Service and store certain information. Tracking
-            technologies used are beacons, tags, and scripts to collect and
-            track information and to improve and analyze Our Service. The
-            technologies We use may include:
-        </p>
-        <ul>
-            <li>
-                <strong>Cookies or Browser Cookies.</strong> A cookie is a small
-                file placed on Your Device. You can instruct Your browser to
-                refuse all Cookies or to indicate when a Cookie is being sent.
-                However, if You do not accept Cookies, You may not be able to
-                use some parts of our Service. Unless you have adjusted Your
-                browser setting so that it will refuse Cookies, our Service may
-                use Cookies.
-            </li>
-            <li>
-                <strong>Web Beacons.</strong> Certain sections of our Service
-                and our emails may contain small electronic files known as web
-                beacons (also referred to as clear gifs, pixel tags, and
-                single-pixel gifs) that permit the Company, for example, to
-                count users who have visited those pages or opened an email and
-                for other related website statistics (for example, recording the
-                popularity of a certain section and verifying system and server
-                integrity).
-            </li>
-        </ul>
-        <p>
-            Cookies can be &quot;Persistent&quot; or &quot;Session&quot;
-            Cookies. Persistent Cookies remain on Your personal computer or
-            mobile device when You go offline, while Session Cookies are deleted
-            as soon as You close Your web browser. You can learn more about
-            cookies on
-            <a
-                href="https://www.termsfeed.com/blog/cookies/#What_Are_Cookies"
-                rel="noopener noreferrer"
-                target="_blank"
-                >TermsFeed website</a
-            >
-            article.
-        </p>
-        <p>
-            We use both Session and Persistent Cookies for the purposes set out
-            below:
-        </p>
-        <ul>
-            <li>
-                <p><strong>Necessary / Essential Cookies</strong></p>
-                <p>Type: Session Cookies</p>
-                <p>Administered by: Us</p>
+
+                <h2>What other people can see</h2>
                 <p>
-                    Purpose: These Cookies are essential to provide You with
-                    services available through the Website and to enable You to
-                    use some of its features. They help to authenticate users
-                    and prevent fraudulent use of user accounts. Without these
-                    Cookies, the services that You have asked for cannot be
-                    provided, and We only use these Cookies to provide You with
-                    those services.
+                    The Hall of Fame publicly ranks daily app streaks and Bible Journey
+                    progress. It shows a masked version of your first name (for example,
+                    "J***l") and your profile picture. You can turn on "Hide my name" in
+                    the Hall of Fame to remove your name and picture from it. Links you
+                    chose to share in the older Daily Believers feature are also public.
                 </p>
-            </li>
-            <li>
+
+                <h2>AI verse insights</h2>
                 <p>
-                    <strong>Cookies Policy / Notice Acceptance Cookies</strong>
+                    When you ask for an AI insight, our server sends the verse text, its
+                    reference, and sometimes the Bible version to Google's Gemini
+                    service, which writes the explanation. We do not send Google your
+                    name, email address, notes, or account ID with that request. We
+                    record that an insight was used so we can apply usage limits.
                 </p>
-                <p>Type: Persistent Cookies</p>
-                <p>Administered by: Us</p>
+
+                <h2>Who receives your data</h2>
                 <p>
-                    Purpose: These Cookies identify if users have accepted the
-                    use of cookies on the Website.
+                    We do not sell your personal data. These companies process data so
+                    the Service can work:
                 </p>
-            </li>
-            <li>
-                <p><strong>Functionality Cookies</strong></p>
-                <p>Type: Persistent Cookies</p>
-                <p>Administered by: Us</p>
+                <ul>
+                    <li>
+                        <strong>DigitalOcean and Vercel</strong> host our servers, web
+                        app, and website.
+                    </li>
+                    <li>
+                        <strong>Supabase</strong> hosts the sermon catalog. It receives
+                        your IP address and any sermon search you make.
+                    </li>
+                    <li>
+                        <strong>Brevo</strong> sends our account emails. It receives your
+                        name and email address.
+                    </li>
+                    <li>
+                        <strong>RevenueCat</strong> manages subscriptions. It receives
+                        your account ID, purchase history, and basic device details.
+                    </li>
+                    <li>
+                        <strong>Google Play</strong> handles purchases made in the Android
+                        app. <strong>Paddle</strong> handles purchases made in the desktop
+                        and web apps, where those are offered.
+                    </li>
+                    <li>
+                        <strong>Google Gemini</strong> writes AI verse insights, as
+                        described above.
+                    </li>
+                    <li>
+                        <strong>Google AdMob and AdSense</strong> show ads, as described
+                        below.
+                    </li>
+                </ul>
                 <p>
-                    Purpose: These Cookies allow us to remember choices You make
-                    when You use the Website, such as remembering your login
-                    details or language preference. The purpose of these Cookies
-                    is to provide You with a more personal experience and to
-                    avoid You having to re-enter your preferences every time You
-                    use the Website.
+                    We may also disclose data when the law requires it, to protect people
+                    or the Service, or as part of a transfer of the Service to a new
+                    owner. If that happens, we will give notice before your data becomes
+                    subject to a different policy.
                 </p>
-            </li>
-        </ul>
-        <p>
-            For more information about the cookies we use and your choices
-            regarding cookies, please visit our Cookies Policy or the Cookies
-            section of our Privacy Policy.
-        </p>
-        <h3 id="advertising">Google AdSense and advertising choices</h3>
-        <p>
-            This website is configured to use Google AdSense on eligible sermon
-            pages. Advertising is paused while we review the site's content and
-            consent setup. The following explains how advertising data may be
-            used when ad serving is enabled.
-        </p>
-        <p>
-            Third-party vendors, including Google, use cookies to serve ads based
-            on your previous visits to this website or other websites. Google's
-            advertising cookies allow Google and its partners to personalize ads
-            based on visits to this site and other sites on the Internet. Depending
-            on your choices and location, ads may instead be non-personalized or
-            limited. Non-personalized advertising may still use cookies or other
-            storage for purposes such as fraud prevention and reporting.
-        </p>
-        <p>
-            Ad serving can involve cookies, web beacons, IP addresses, browser and
-            device information, and other online identifiers. Google and other
-            participating advertising vendors may place or read cookies, collect
-            these identifiers, and use or share information to deliver and measure
-            ads, limit repeated ads, and detect invalid traffic.
-        </p>
-        <ul>
-            <li>
-                Manage Google's personalized advertising through
-                <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">My Ad Center</a>.
-            </li>
-            <li>
-                Learn about other participating vendors and their opt-out choices at
-                <a href="https://optout.aboutads.info/" target="_blank" rel="noopener noreferrer">YourAdChoices</a>.
-                These choices may depend on the browser and device you use.
-            </li>
-            <li>
-                Read <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">how Google uses information from partner sites</a>,
-                <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google's advertising technology information</a>,
-                and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
-            </li>
-        </ul>
-        <p>
-            Where consent is required, advertising must respect the choices
-            collected through the applicable consent message before using data
-            for purposes that require permission. Agreeing to this Privacy Policy
-            does not by itself give consent to advertising cookies. You can also
-            control or clear cookies in your browser settings; doing so may reset
-            previously saved choices.
-        </p>
-        <h3>Use of Your Personal Data</h3>
-        <p>The Company may use Personal Data for the following purposes:</p>
-        <ul>
-            <li>
                 <p>
-                    <strong>To provide and maintain our Service</strong>,
-                    including to monitor the usage of our Service.
+                    These providers may process data in countries other than yours, where
+                    data protection laws may differ.
                 </p>
-            </li>
-            <li>
+
+                <h2 id="advertising">Advertising</h2>
                 <p>
-                    <strong>To manage Your Account:</strong> to manage Your
-                    registration as a user of the Service. The Personal Data You
-                    provide can give You access to different functionalities of
-                    the Service that are available to You as a registered user.
+                    <strong>Mobile app:</strong> people without a Sync plan see ads from
+                    Google AdMob, and can choose to watch ads to unlock some features.
+                    AdMob collects and shares your IP address (which can indicate your
+                    approximate location), your device's advertising ID and other device
+                    identifiers, how you interact with ads and the app, and diagnostic
+                    information. Google uses these for advertising, analytics, and fraud
+                    prevention.
                 </p>
-            </li>
-            <li>
                 <p>
-                    <strong>For the performance of a contract:</strong> the
-                    development, compliance and undertaking of the purchase
-                    contract for the products, items or services You have
-                    purchased or of any other contract with Us through the
-                    Service.
+                    <strong>Web app:</strong> people without a Sync plan may see Google
+                    AdSense ads on the daily devotional page.
                 </p>
-            </li>
-            <li>
                 <p>
-                    <strong>To contact You:</strong> To contact You by email,
-                    telephone calls, SMS, or other equivalent forms of
-                    electronic communication, such as a mobile application's
-                    push notifications regarding updates or informative
-                    communications related to the functionalities, products or
-                    contracted services, including the security updates, when
-                    necessary or reasonable for their implementation.
+                    <strong>Website:</strong> ads on sermon pages are currently turned
+                    off. If we turn them on, they will also come from Google AdSense.
                 </p>
-            </li>
-            <li>
                 <p>
-                    <strong>To provide You</strong> with news, special offers
-                    and general information about other goods, services and
-                    events which we offer that are similar to those that you
-                    have already purchased or enquired about unless You have
-                    opted not to receive such information.
+                    <strong>Desktop app:</strong> it does not show ads.
                 </p>
-            </li>
-            <li>
                 <p>
-                    <strong>To manage Your requests:</strong> To attend and
-                    manage Your requests to Us.
+                    Google and other ad companies may use cookies, web beacons, IP
+                    addresses, and other identifiers to serve ads based on your visits to
+                    this and other sites and apps, measure ads, and detect invalid
+                    traffic. Non-personalized ads may still use identifiers for fraud
+                    prevention and reporting.
                 </p>
-            </li>
-            <li>
+                <h3>Your ad choices</h3>
+                <ul>
+                    <li>
+                        Where consent is required, we ask before showing ads. In the
+                        mobile app you can change your answer later under Help, About, Ad
+                        privacy choices.
+                    </li>
+                    <li>
+                        On Android, you can delete or reset your advertising ID in your
+                        device's privacy settings.
+                    </li>
+                    <li>
+                        Manage Google's personalized ads in
+                        <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">My Ad Center</a>,
+                        and other companies' ads at
+                        <a href="https://optout.aboutads.info/" target="_blank" rel="noopener noreferrer">YourAdChoices</a>.
+                    </li>
+                    <li>
+                        Read
+                        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">how Google uses information from sites and apps that use its services</a>
+                        and
+                        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
+                    </li>
+                </ul>
+
+                <h2>Cookies and browser storage</h2>
                 <p>
-                    <strong>For business transfers:</strong> We may use Your
-                    information to evaluate or conduct a merger, divestiture,
-                    restructuring, reorganization, dissolution, or other sale or
-                    transfer of some or all of Our assets, whether as a going
-                    concern or as part of bankruptcy, liquidation, or similar
-                    proceeding, in which Personal Data held by Us about our
-                    Service users is among the assets transferred.
+                    The web app uses your browser's storage to keep you signed in and
+                    remember your settings. Google may set cookies where AdSense ads are
+                    shown. You can clear or block cookies and site data in your browser,
+                    but you may need to sign in again.
                 </p>
-            </li>
-            <li>
+
+                <h2>How long we keep data</h2>
+                <ul>
+                    <li>
+                        <strong>Account, study, and progress data:</strong> until you
+                        delete it or delete your account.
+                    </li>
+                    <li>
+                        <strong>Sync history:</strong> the technical log of changes sent
+                        between your devices is deleted after about 90 days.
+                    </li>
+                    <li>
+                        <strong>Feedback:</strong> deleted about 30 days after we mark it
+                        as resolved, or when you delete your account.
+                    </li>
+                    <li>
+                        <strong>Purchase records:</strong> Google Play, Paddle, and
+                        RevenueCat keep their own transaction records under their own
+                        policies and legal duties.
+                    </li>
+                    <li>
+                        <strong>Backups:</strong> deleted data may remain in backup copies
+                        until those copies are replaced or removed. We do not use them for
+                        anything other than recovery.
+                    </li>
+                </ul>
+
+                <h2>Deleting your data</h2>
                 <p>
-                    <strong>For other purposes</strong>: We may use Your
-                    information for other purposes, such as data analysis,
-                    identifying usage trends, determining the effectiveness of
-                    our promotional campaigns and to evaluate and improve our
-                    Service, products, services, marketing and your experience.
+                    You can delete your account in the app, or ask us by email if you no
+                    longer have the app. Our
+                    <a href="/delete-account">account deletion page</a> explains both
+                    ways, what is removed, and what stays.
                 </p>
-            </li>
-        </ul>
-        <p>
-            We may share Your personal information in the following situations:
-        </p>
-        <ul>
-            <li>
-                <strong>With Service Providers:</strong> We may share Your
-                personal information with Service Providers to monitor and
-                analyze the use of our Service, to contact You.
-            </li>
-            <li>
-                <strong>For business transfers:</strong> We may share or
-                transfer Your personal information in connection with, or during
-                negotiations of, any merger, sale of Company assets, financing,
-                or acquisition of all or a portion of Our business to another
-                company.
-            </li>
-            <li>
-                <strong>With Affiliates:</strong> We may share Your information
-                with Our affiliates, in which case we will require those
-                affiliates to honor this Privacy Policy. Affiliates include Our
-                parent company and any other subsidiaries, joint venture
-                partners or other companies that We control or that are under
-                common control with Us.
-            </li>
-            <li>
-                <strong>With business partners:</strong> We may share Your
-                information with Our business partners to offer You certain
-                products, services or promotions.
-            </li>
-            <li>
-                <strong>With other users:</strong> when You share personal
-                information or otherwise interact in the public areas with other
-                users, such information may be viewed by all users and may be
-                publicly distributed outside.
-            </li>
-            <li>
-                <strong>With Your consent</strong>: We may disclose Your
-                personal information for any other purpose with Your consent.
-            </li>
-        </ul>
-        <h3>Retention of Your Personal Data</h3>
-        <p>
-            The Company will retain Your Personal Data only for as long as is
-            necessary for the purposes set out in this Privacy Policy. We will
-            retain and use Your Personal Data to the extent necessary to comply
-            with our legal obligations (for example, if we are required to
-            retain your data to comply with applicable laws), resolve disputes,
-            and enforce our legal agreements and policies.
-        </p>
-        <p>
-            The Company will also retain Usage Data for internal analysis
-            purposes. Usage Data is generally retained for a shorter period of
-            time, except when this data is used to strengthen the security or to
-            improve the functionality of Our Service, or We are legally
-            obligated to retain this data for longer time periods.
-        </p>
-        <h3>Transfer of Your Personal Data</h3>
-        <p>
-            Your information, including Personal Data, is processed at the
-            Company's operating offices and in any other places where the
-            parties involved in the processing are located. It means that this
-            information may be transferred to — and maintained on — computers
-            located outside of Your state, province, country or other
-            governmental jurisdiction where the data protection laws may differ
-            than those from Your jurisdiction.
-        </p>
-        <p>
-            Your consent to this Privacy Policy followed by Your submission of
-            such information represents Your agreement to that transfer.
-        </p>
-        <p>
-            The Company will take all steps reasonably necessary to ensure that
-            Your data is treated securely and in accordance with this Privacy
-            Policy and no transfer of Your Personal Data will take place to an
-            organization or a country unless there are adequate controls in
-            place including the security of Your data and other personal
-            information.
-        </p>
-        <h3>Delete Your Personal Data</h3>
-        <p>
-            You have the right to delete or request that We assist in deleting
-            the Personal Data that We have collected about You.
-        </p>
-        <p>
-            Our Service may give You the ability to delete certain information
-            about You from within the Service.
-        </p>
-        <p>
-            You may update, amend, or delete Your information at any time by
-            signing in to Your Account, if you have one, and visiting the
-            account settings section that allows you to manage Your personal
-            information. You may also contact Us to request access to, correct,
-            or delete any personal information that You have provided to Us.
-        </p>
-        <p>
-            Please note, however, that We may need to retain certain information
-            when we have a legal obligation or lawful basis to do so.
-        </p>
-        <h3>Disclosure of Your Personal Data</h3>
-        <h4>Business Transactions</h4>
-        <p>
-            If the Company is involved in a merger, acquisition or asset sale,
-            Your Personal Data may be transferred. We will provide notice before
-            Your Personal Data is transferred and becomes subject to a different
-            Privacy Policy.
-        </p>
-        <h4>Law enforcement</h4>
-        <p>
-            Under certain circumstances, the Company may be required to disclose
-            Your Personal Data if required to do so by law or in response to
-            valid requests by public authorities (e.g. a court or a government
-            agency).
-        </p>
-        <h4>Other legal requirements</h4>
-        <p>
-            The Company may disclose Your Personal Data in the good faith belief
-            that such action is necessary to:
-        </p>
-        <ul>
-            <li>Comply with a legal obligation</li>
-            <li>Protect and defend the rights or property of the Company</li>
-            <li>
-                Prevent or investigate possible wrongdoing in connection with
-                the Service
-            </li>
-            <li>
-                Protect the personal safety of Users of the Service or the
-                public
-            </li>
-            <li>Protect against legal liability</li>
-        </ul>
-        <h3>Security of Your Personal Data</h3>
-        <p>
-            The security of Your Personal Data is important to Us, but remember
-            that no method of transmission over the Internet, or method of
-            electronic storage is 100% secure. While We strive to use
-            commercially acceptable means to protect Your Personal Data, We
-            cannot guarantee its absolute security.
-        </p>
-        <h2>Children's Privacy</h2>
-        <p>
-            Our Service does not address anyone under the age of 13. We do not
-            knowingly collect personally identifiable information from anyone
-            under the age of 13. If You are a parent or guardian and You are
-            aware that Your child has provided Us with Personal Data, please
-            contact Us. If We become aware that We have collected Personal Data
-            from anyone under the age of 13 without verification of parental
-            consent, We take steps to remove that information from Our servers.
-        </p>
-        <p>
-            If We need to rely on consent as a legal basis for processing Your
-            information and Your country requires consent from a parent, We may
-            require Your parent's consent before We collect and use that
-            information.
-        </p>
-        <h2>Links to Other Websites</h2>
-        <p>
-            Our Service may contain links to other websites that are not
-            operated by Us. If You click on a third party link, You will be
-            directed to that third party's site. We strongly advise You to
-            review the Privacy Policy of every site You visit.
-        </p>
-        <p>
-            We have no control over and assume no responsibility for the
-            content, privacy policies or practices of any third party sites or
-            services.
-        </p>
-        <h2>Changes to this Privacy Policy</h2>
-        <p>
-            We may update Our Privacy Policy from time to time. We will notify
-            You of any changes by posting the new Privacy Policy on this page.
-        </p>
-        <p>
-            We will let You know via email and/or a prominent notice on Our
-            Service, prior to the change becoming effective and update the
-            &quot;Last updated&quot; date at the top of this Privacy Policy.
-        </p>
-        <p>
-            You are advised to review this Privacy Policy periodically for any
-            changes. Changes to this Privacy Policy are effective when they are
-            posted on this page.
-        </p>
-        <h2>Contact Us</h2>
-        <p>
-            If you have any questions about this Privacy Policy, You can contact
-            us:
-        </p>
-        <ul>
-            <li>By email: <a href="mailto:me@jenuel.dev">me@jenuel.dev</a></li>
-        </ul>
+
+                <h2>Your rights</h2>
+                <p>
+                    Depending on where you live, you may have the right to access,
+                    correct, delete, or receive a copy of your data, to object to or
+                    limit how we use it, and to withdraw consent. You can change most
+                    details in your account settings. For anything else, email us. You
+                    can also complain to your local data protection authority.
+                </p>
+
+                <h2>Security</h2>
+                <p>
+                    Data sent between our apps and servers is encrypted in transit with
+                    HTTPS, and passwords are stored as hashes. No system is completely
+                    secure, so we cannot guarantee absolute security.
+                </p>
+
+                <h2>Children</h2>
+                <p>
+                    The Service is not directed to children under 13, and we do not
+                    knowingly collect personal data from them. If you believe a child has
+                    given us personal data, contact us and we will delete it. In some
+                    countries, people older than 13 also need a parent's permission.
+                </p>
+
+                <h2>Other websites</h2>
+                <p>
+                    The Service links to websites we do not run. Their own privacy
+                    policies apply there.
+                </p>
+
+                <h2>Changes to this policy</h2>
+                <p>
+                    We will post changes on this page and update the date at the top. If
+                    a change is significant, we will also give notice in the Service or
+                    by email.
+                </p>
+
+                <h2>Contact us</h2>
+                <p>
+                    Believers Sword is made by Jenuel Ganawed in the Philippines. For
+                    privacy questions or requests, email
+                    <a href="mailto:me@jenuel.dev">me@jenuel.dev</a>.
+                </p>
             </div>
         </div>
     </main>

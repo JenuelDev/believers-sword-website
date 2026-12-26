@@ -17,7 +17,7 @@ defineOgImage("BelieverSwordOg", {
         <div class="container">
             <div class="prose">
             <h1>Terms &amp; Conditions</h1>
-            <p class="prose-updated">Last updated: June 2, 2026</p>
+            <p class="prose-updated">Last updated: December 26, 2026</p>
 
                 <p>
                     These Terms &amp; Conditions ("Terms") govern your access to and use of
@@ -31,83 +31,116 @@ defineOgImage("BelieverSwordOg", {
                 <h2>Eligibility &amp; Accounts</h2>
                 <p>
                     You may use the Service without an account to read and study offline.
-                    Some features — including cross-device sync, the web app, and AI features
-                    — require an account. You are responsible for keeping your login
+                    Some features, including cross-device sync, the web app, and AI verse
+                    insights, require an account. You are responsible for keeping your login
                     credentials secure and for all activity that occurs under your account.
                     You must provide accurate information and promptly update it if it
-                    changes. You may delete your account at any time from within the app or
-                    via our
-                    <a href="/delete-account">account deletion page</a>.
+                    changes. You may delete your account at any time in the app or by email, as
+                    described on our
+                    <a href="/delete-account">account deletion page</a>. You must be at
+                    least 13 years old to create an account.
                 </p>
 
                 <h2>The Service</h2>
                 <p>
                     Believers Sword is a Bible reader and study tool. Bible texts provided in
                     the Service are public-domain or appropriately licensed translations.
-                    Your personal study data — such as notes, highlights, bookmarks, and
-                    prayer lists — belongs to you. We store and sync this data only to
-                    provide the Service to you.
+                    Your personal study data, such as notes, highlights, bookmarks, and prayer
+                    lists, belongs to you. We store and sync this data only to provide the
+                    Service to you. Our <a href="/privacy-policy">Privacy Policy</a>
+                    explains how we handle it.
+                </p>
+
+                <h2>Ads</h2>
+                <p>
+                    The free version of the mobile and web apps shows ads. In the mobile
+                    app you can also choose to watch an ad to unlock some features for
+                    free. A Sync subscription removes ads from the mobile app, except those
+                    you choose to watch to unlock something.
                 </p>
 
                 <h2>Subscriptions &amp; Billing</h2>
                 <p>
-                    Believers Sword offers a free tier and paid subscription tiers ("Sync"
-                    and "Pro"). Current pricing and features are shown in the app.
+                    Believers Sword is free to use and offers one paid subscription,
+                    "Sync", which backs up your study data and syncs it across your
+                    devices. The current price and features are shown in the app before you
+                    buy.
                 </p>
                 <ul>
                     <li>
-                        Paid subscriptions are purchased and billed through the app store on
-                        the platform where you subscribe (for example, the Apple App Store or
-                        Google Play). Your subscription is tied to your account and unlocks
-                        the corresponding features across mobile, desktop, and the web app.
+                        In the Android app, Sync is purchased and billed through Google
+                        Play. In the desktop and web apps, where checkout is offered, it is
+                        sold and billed by Paddle.com, our reseller and merchant of record.
+                        Your subscription is tied to your Believers Sword account and works
+                        across mobile, desktop, and the web.
                     </li>
                     <li>
-                        Subscriptions automatically renew at the end of each billing period
-                        unless cancelled at least 24 hours before the period ends. Your
-                        payment method is charged at confirmation of purchase and at each
-                        renewal.
+                        Subscriptions renew automatically at the end of each billing period
+                        until you cancel. Your payment method is charged when you buy and at
+                        each renewal. Cancel before the renewal date to avoid the next
+                        charge.
                     </li>
                     <li>
-                        You can manage or cancel your subscription at any time through your
-                        app store account settings. Cancellation stops future renewals; you
-                        retain access until the end of the current paid period.
+                        Cancel where you subscribed: in your Google Play subscription
+                        settings, or through "Payment method &amp; cancel" in the desktop or
+                        web app for a Paddle subscription. You keep access until the end of
+                        the period you have paid for.
+                    </li>
+                    <li>
+                        <strong>Deleting your account or uninstalling the app does not
+                        cancel your subscription.</strong> Cancel it first.
                     </li>
                     <li>
                         Prices may change. Where required, we will give advance notice, and
-                        any change will apply only to subsequent billing periods.
+                        any change will apply only to later billing periods.
+                    </li>
+                    <li>
+                        If you have an older plan that we no longer sell, the same billing
+                        and cancellation rules apply to it.
                     </li>
                 </ul>
                 <p>
                     Refunds are handled according to our
-                    <a href="/refund-policy">Refund Policy</a> and the policies of the app
-                    store through which you purchased.
+                    <a href="/refund-policy">Refund Policy</a> and the policies of the
+                    store or payment provider you bought from.
                 </p>
 
-                <h2>AI Features &amp; Acceptable Use</h2>
+                <h2>AI Verse Insights &amp; Acceptable Use</h2>
                 <p>
-                    Paid tiers include AI-assisted features such as verse insights, sermon
-                    preparation, devotionals, and chat. These features run online and are
-                    provided subject to fair-use limits that refresh periodically. By using
-                    them you understand and agree that:
+                    The mobile app can generate an AI insight about a Bible verse, usually
+                    after you watch an ad. This feature runs online and has usage limits. By
+                    using it you understand and agree that:
                 </p>
                 <ul>
                     <li>
                         AI-generated content may be inaccurate, incomplete, or theologically
                         imprecise. It is provided as a study aid only and is
                         <strong>not</strong> a substitute for Scripture, prayer, or pastoral
-                        and theological counsel. You are encouraged to test all content
-                        against the Bible and sound biblical teaching.
+                        and theological counsel. Test it against the Bible and sound
+                        biblical teaching.
                     </li>
                     <li>
-                        You will not use the AI features to generate unlawful, harmful,
-                        hateful, deceptive, or abusive content, or to attempt to bypass usage
-                        limits, reverse-engineer, or overload the Service.
+                        You will not try to bypass usage limits, misuse the feature to
+                        produce harmful or deceptive content, or reverse-engineer or
+                        overload the Service.
                     </li>
                     <li>
-                        We may set, change, or enforce usage limits and may suspend access in
-                        cases of abuse to keep the Service reliable for everyone.
+                        We may change usage limits, change or withdraw the feature, and
+                        suspend access in cases of abuse.
+                    </li>
+                    <li>
+                        If an insight is offensive or wrong, please tell us through Send
+                        Feedback in the app or by email.
                     </li>
                 </ul>
+
+                <h2>Public Features</h2>
+                <p>
+                    The Hall of Fame publicly shows a masked first name and the profile
+                    picture of people with ranked streaks or progress. You can hide yours in
+                    the Hall of Fame. Do not use a username, name, or profile picture that is
+                    offensive, misleading, or belongs to someone else. We may remove it.
+                </p>
 
                 <h2>Your Content</h2>
                 <p>
